@@ -4,4 +4,4 @@
 
 
 
-[Home]: ../Home.md
+[Home]: https://github.com/jyrki-dev/noTidalAPI/wiki
