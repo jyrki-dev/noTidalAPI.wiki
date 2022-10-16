@@ -1,4 +1,5 @@
 # noTidalApi
+
 > Connect to the Tidal music service through NodeJS
 
 [![Contributors][contributors-shield]][contributors-url]
@@ -10,7 +11,7 @@
 
 Unofficial NodeJS API for TIDAL music streaming service. Based on the Python [python-tidal][pytidal] API by tamland.
 
-![](header.png)
+![Header](header.png)
 
 ## Installation
 
@@ -49,8 +50,8 @@ tracks.forEarch((track) => {
 
 Using with the CLI:
 
-```sh
-notidalapi album 66236918
+```txt
+$ notidalapi album 66236918
 ```
 
 _For more examples and usage, please refer to the [Wiki][wiki]._
