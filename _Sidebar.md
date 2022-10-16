@@ -5,4 +5,4 @@
 
 
 [Home]: https://github.com/jyrki-dev/noTidalAPI/wiki
-[plan-for-readme]: ./plan-for-readme.md
+[plan-for-readme]: /jyrki/dev/noTidalAPI/wiki/plan-for-readme
